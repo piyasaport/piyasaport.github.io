@@ -10,9 +10,9 @@
 <main>
   <p><a href="index.html">← Piyasaport</a></p>
   <h1>Gizlilik Politikası</h1>
-  <p class="alt">Son güncelleme: 4 Aralık 2026</p>
+  <p class="alt">Son güncelleme: 13 Aralık 2026</p>
 
-  <p>Bu politika, Piyasaport'un iç yayın aracı "Piyasaport Yayin" uygulamasının Google ve YouTube verilerini nasıl kullandığını açıklar.</p>
+  <p>Bu politika, Piyasaport'un iç yayın aracı "Piyasaport Yayin" uygulamasının Google, YouTube ve TikTok verilerini nasıl kullandığını açıklar. Uygulama TikTok'ta "Piyasaport" adıyla kayıtlıdır.</p>
 
   <h2>Uygulama ne yapar</h2>
   <ul>
@@ -20,6 +20,8 @@
     <li>Kendi kanalının açıklamasını, anahtar kelimelerini ve kapak görselini (banner) günceller.</li>
     <li>Kendi videolarına gelen yorumları okur, yanıtlar ve gerektiğinde inceleme için bekletir ya da gizler.</li>
     <li>Kendi kanalının istatistiklerini okur: izlenme, izlenme süresi, izleyicinin videoda kalma oranı, trafik kaynakları, abone değişimi (YouTube Analytics API).</li>
+    <li>Piyasaport'un kendi TikTok hesabına video taslağı gönderir (TikTok Content Posting API). Taslak TikTok uygulamasının gelen kutusuna düşer; açıklamayı, ayarları ve paylaşımı Piyasaport TikTok uygulamasında kendisi yapar. Uygulama TikTok'ta kendiliğinden herkese açık paylaşım yapmaz.</li>
+    <li>Kendi TikTok hesabının temel bilgilerini ve istatistiklerini okur: görünen ad, takipçi sayısı, video sayısı, kendi herkese açık videolarının listesi ve izlenme sayıları (TikTok Login Kit ve Display API).</li>
   </ul>
   <p>Her yayın, düzenleme ve yorum yanıtı yayımlanmadan önce Piyasaport tarafından elle onaylanır. Uygulama video, yorum, oynatma listesi ya da başka bir içerik silmez.</p>
   <p>Uygulama yalnız Piyasaport'un kendi hesabıyla kullanılır ve başka kullanıcılara sunulmaz. Başka kişilerin hesaplarına ya da kanallarına erişmez. Başka kişilere ait olarak yalnız, Piyasaport videolarına bırakılan herkese açık yorumları (yorum metni ve yorumcunun herkese açık kanal adı) okur.</p>
@@ -30,11 +32,18 @@
     <li><code>youtube.upload</code> ve <code>youtube.readonly</code>: video yükleme ve kendi kanalının verilerini okuma (ilk kurulumda verilen izinler).</li>
     <li><code>yt-analytics.readonly</code>: kendi kanalının istatistik raporlarını okuma.</li>
   </ul>
+  <p>TikTok izinleri:</p>
+  <ul>
+    <li><code>user.info.basic</code>: bağlanan hesabın Piyasaport'un kendi hesabı olduğunu doğrulama (hesap kimliği, görünen ad).</li>
+    <li><code>user.info.stats</code>: kendi hesabının takipçi ve video sayısını okuma.</li>
+    <li><code>video.list</code>: kendi herkese açık videolarının listesini ve izlenme sayılarını okuma.</li>
+    <li><code>video.upload</code>: kendi hesabına video taslağı gönderme. Doğrudan paylaşım izni (<code>video.publish</code>) istenmez ve kullanılmaz.</li>
+  </ul>
 
   <h2>Hangi veriler, nasıl saklanır</h2>
   <ul>
-    <li><strong>Erişim belirteçleri:</strong> Google'ın verdiği yetkilendirme belirteçleri yalnız Piyasaport'un kendi otomasyon sunucusunda şifreli kimlik bilgisi olarak saklanır.</li>
-    <li><strong>Kanal istatistikleri:</strong> yalnız Piyasaport'un kendi içerik performansını değerlendirmek için iç raporlarda kullanılır; en fazla 36 ay saklanır.</li>
+    <li><strong>Erişim belirteçleri:</strong> Google'ın verdiği yetkilendirme belirteçleri yalnız Piyasaport'un kendi otomasyon sunucusunda şifreli kimlik bilgisi olarak saklanır. TikTok'un verdiği belirteçler yalnız aynı sunucuda, dışarıya kapalı bir veri tablosunda saklanır.</li>
+    <li><strong>Kanal ve hesap istatistikleri (YouTube, TikTok):</strong> yalnız Piyasaport'un kendi içerik performansını değerlendirmek için iç raporlarda kullanılır; en fazla 36 ay saklanır.</li>
     <li><strong>Yorumlar ve diğer API verileri</strong> (video başlıkları, yorum metinleri, yorumcu adları): yalnız yanıt ve denetim için okunur; en geç 30 gün içinde yenilenir ya da silinir.</li>
     <li>Veriler satılmaz, reklam amacıyla kullanılmaz, üçüncü taraflarla paylaşılmaz.</li>
   </ul>
@@ -43,8 +52,11 @@
   <p>Bu uygulama YouTube API Hizmetlerini kullanır. Kullanımı <a href="https://www.youtube.com/t/terms">YouTube Hizmet Şartları</a>'na tabidir. Google'ın verileri nasıl işlediği için <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a>'na bakınız.</p>
   <p>Piyasaport Yayin'in Google API'lerinden aldığı bilgileri kullanması ve başka bir uygulamaya aktarması, Sınırlı Kullanım (Limited Use) şartları dahil <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Hizmetleri Kullanıcı Verileri Politikası</a>'na uygundur.</p>
 
+  <h2>TikTok API</h2>
+  <p>Uygulama TikTok'un Login Kit, Content Posting API ve Display API hizmetlerini yalnız Piyasaport'un kendi TikTok hesabıyla kullanır. Kullanımı <a href="https://www.tiktok.com/legal/terms-of-service">TikTok Hizmet Şartları</a>'na tabidir. TikTok'un verileri nasıl işlediği için <a href="https://www.tiktok.com/legal/privacy-policy">TikTok Gizlilik Politikası</a>'na bakınız.</p>
+
   <h2>Erişimi kaldırma ve silme</h2>
-  <p>Uygulamanın erişimi istendiği zaman <a href="https://myaccount.google.com/permissions">Google hesabı izinleri</a> sayfasından kaldırılabilir. Erişim kaldırıldığında sunucudaki belirteçler geçersiz olur ve silinir; uygulamanın okuduğu tüm veriler (istatistikler dahil) en geç 30 gün içinde silinir.</p>
+  <p>Uygulamanın erişimi istendiği zaman <a href="https://myaccount.google.com/permissions">Google hesabı izinleri</a> sayfasından, TikTok erişimi ise TikTok uygulamasının güvenlik ve izin ayarlarından kaldırılabilir. Erişim kaldırıldığında sunucudaki belirteçler geçersiz olur ve silinir; uygulamanın okuduğu tüm veriler (istatistikler dahil) en geç 30 gün içinde silinir.</p>
 
   <h2>İletişim</h2>
   <p>Sorular için YouTube kanalı üzerinden ulaşılabilir: <a href="https://www.youtube.com/@piyasaport">youtube.com/@piyasaport</a>.</p>
@@ -53,14 +65,16 @@
 
   <section lang="en">
     <h1>Privacy Policy</h1>
-    <p class="alt">Last updated: December 4, 2026</p>
-    <p>This policy explains how "Piyasaport Yayin", Piyasaport's internal publishing tool, uses Google and YouTube data.</p>
+    <p class="alt">Last updated: December 13, 2026</p>
+    <p>This policy explains how "Piyasaport Yayin", Piyasaport's internal publishing tool, uses Google, YouTube and TikTok data. On TikTok the app is registered under the name "Piyasaport".</p>
     <h2>What the app does</h2>
     <ul>
       <li>Uploads videos and thumbnails to Piyasaport's own YouTube channel and edits the titles, descriptions and playlists of its own videos (YouTube Data API).</li>
       <li>Updates its own channel's description, keywords and banner image.</li>
       <li>Reads comments on its own videos, replies to them and, when needed, holds them for review or hides them.</li>
       <li>Reads its own channel's statistics: views, watch time, audience retention, traffic sources and subscriber changes (YouTube Analytics API).</li>
+      <li>Sends video drafts to Piyasaport's own TikTok account (TikTok Content Posting API). The draft arrives in the TikTok app inbox; Piyasaport writes the caption, chooses the settings and publishes the video itself in the TikTok app. The app never publishes publicly on TikTok on its own.</li>
+      <li>Reads its own TikTok account's basic information and statistics: display name, follower count, video count, the list of its own public videos and their view counts (TikTok Login Kit and Display API).</li>
     </ul>
     <p>Every publication, edit and comment reply is approved manually by Piyasaport before it goes live. The app does not delete videos, comments, playlists or any other content.</p>
     <p>The app is used only with Piyasaport's own account and is not offered to other users. It does not access other people's accounts or channels. The only data belonging to other people that it reads is public comments left on Piyasaport's videos (comment text and the commenter's public channel name).</p>
@@ -70,18 +84,27 @@
       <li><code>youtube.upload</code> and <code>youtube.readonly</code>: uploading videos and reading its own channel data (granted at initial setup).</li>
       <li><code>yt-analytics.readonly</code>: reading its own channel's analytics reports.</li>
     </ul>
+    <p>TikTok scopes:</p>
+    <ul>
+      <li><code>user.info.basic</code>: confirming that the connected account is Piyasaport's own (account ID, display name).</li>
+      <li><code>user.info.stats</code>: reading its own account's follower and video counts.</li>
+      <li><code>video.list</code>: reading the list of its own public videos and their view counts.</li>
+      <li><code>video.upload</code>: sending video drafts to its own account. The direct posting scope (<code>video.publish</code>) is neither requested nor used.</li>
+    </ul>
     <h2>Data and storage</h2>
     <ul>
-      <li><strong>Access tokens:</strong> authorization tokens issued by Google are stored only as encrypted credentials on Piyasaport's own automation server.</li>
-      <li><strong>Channel statistics:</strong> used only in internal reports to evaluate Piyasaport's own content performance; kept for at most 36 months.</li>
+      <li><strong>Access tokens:</strong> authorization tokens issued by Google are stored only as encrypted credentials on Piyasaport's own automation server. Tokens issued by TikTok are stored only on the same server, in a data table that is not accessible from outside.</li>
+      <li><strong>Channel and account statistics (YouTube, TikTok):</strong> used only in internal reports to evaluate Piyasaport's own content performance; kept for at most 36 months.</li>
       <li><strong>Comments and other API data</strong> (video titles, comment text, commenter names): read only for replying and moderation; refreshed or deleted within 30 days.</li>
       <li>Data is not sold, not used for advertising and not shared with third parties.</li>
     </ul>
     <h2>YouTube API Services</h2>
     <p>This app uses YouTube API Services. By using it you agree to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> for how Google handles data.</p>
     <p>Piyasaport Yayin's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+    <h2>TikTok API</h2>
+    <p>The app uses TikTok's Login Kit, Content Posting API and Display API only with Piyasaport's own TikTok account. Its use is subject to the <a href="https://www.tiktok.com/legal/terms-of-service">TikTok Terms of Service</a>. See the <a href="https://www.tiktok.com/legal/privacy-policy">TikTok Privacy Policy</a> for how TikTok handles data.</p>
     <h2>Revoking access and deletion</h2>
-    <p>Access can be revoked at any time via the <a href="https://myaccount.google.com/permissions">Google Account permissions</a> page. When access is revoked, stored tokens become invalid and are deleted; all data read by the app, including statistics, is deleted within 30 days.</p>
+    <p>Access can be revoked at any time via the <a href="https://myaccount.google.com/permissions">Google Account permissions</a> page; TikTok access can be revoked in the security and permission settings of the TikTok app. When access is revoked, stored tokens become invalid and are deleted; all data read by the app, including statistics, is deleted within 30 days.</p>
     <h2>Contact</h2>
     <p>Questions can be sent via the YouTube channel: <a href="https://www.youtube.com/@piyasaport">youtube.com/@piyasaport</a>.</p>
   </section>
